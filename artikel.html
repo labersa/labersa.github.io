@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Kumpulan artikel terbaru, tips liburan, info wahana, olahraga Futsal & Padel, dan promo spesial dari Riau Fantasi (Labersa Water & Theme Park) Pekanbaru.">
-    <title>Artikel & Berita Terbaru - Riau Fantasi</title>
+    <meta name="description" content="Daftar Artikel, Berita Terbaru, Tips Liburan, dan Promo Spesial di Riau Fantasi (Labersa Water & Theme Park) Pekanbaru.">
+    <title>Daftar Artikel & Berita Terbaru - Riau Fantasi</title>
+    
     <!-- Favicon -->
     <link rel="icon" href="https://labersa.github.io/rifan.png" type="image/png">
     
@@ -13,31 +14,23 @@
     <!-- FontAwesome Icons -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
     
-    <!-- Kode Verifikasi Google AdSense -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7937373136749693" crossorigin="anonymous"></script>
-
     <style>
-        .glass-nav {
-            background: rgba(255, 255, 255, 0.95);
-            backdrop-filter: blur(10px);
-        }
-        .text-shadow-lg {
-            text-shadow: 0 2px 10px rgba(0,0,0,0.6);
-        }
+        .glass-nav { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+        .text-shadow-none { text-shadow: none !important; }
     </style>
 </head>
 <body class="font-sans text-slate-800 bg-slate-50 selection:bg-sky-200 selection:text-sky-900">
 
-    <!-- COOKIE CONSENT BANNER -->
-    <div id="cookie-consent" class="fixed bottom-0 left-0 w-full bg-slate-900/95 backdrop-blur-md text-slate-300 p-4 md:px-8 z-[100] hidden flex-col md:flex-row items-center justify-between gap-4 shadow-[0_-10px_20px_rgba(0,0,0,0.2)] border-t border-slate-700">
-        <div class="text-xs md:text-sm font-medium text-center md:text-left leading-relaxed">
-            Situs web ini menggunakan cookie dari Google (termasuk cookie DART) untuk menayangkan iklan yang relevan, mempersonalisasi konten, dan menganalisis traffic. Dengan terus menggunakan situs ini, Anda menyetujui penggunaan cookie kami. 
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-consent" class="fixed bottom-0 left-0 w-full bg-slate-900/95 backdrop-blur-md text-slate-300 p-4 md:px-8 z-[100] hidden flex-col md:flex-row items-center justify-between gap-4 shadow-[0_-10px_20px_rgba(0,0,0,0.2)] border-t border-slate-700 text-shadow-none text-center md:text-left">
+        <div class="text-xs md:text-sm font-medium leading-relaxed">
+            Situs web ini menggunakan cookie dari Google untuk menayangkan iklan yang relevan dan menganalisis traffic. 
             <a href="privacy-policy.html" class="text-sky-400 hover:text-sky-300 underline font-bold ml-1">Pelajari Kebijakan Privasi</a>.
         </div>
         <button onclick="acceptCookies()" class="bg-sky-500 hover:bg-sky-400 text-white font-black py-2.5 px-8 rounded-full text-sm whitespace-nowrap transition-all hover:scale-105 shadow-lg shadow-sky-500/30">Mengerti & Setuju</button>
     </div>
 
-    <!-- NAVBAR (HEADER) -->
+    <!-- Navbar Lengkap -->
     <nav class="fixed top-0 left-0 w-full z-50 glass-nav border-b border-sky-100 transition-all duration-300 shadow-sm text-shadow-none">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-16 md:h-20">
@@ -54,7 +47,7 @@
                     <!-- Navigasi Desktop -->
                     <div class="hidden md:flex space-x-4 lg:space-x-6 items-center text-slate-600 font-bold text-sm lg:text-base">
                         <a href="index.html" class="hover:text-sky-600 transition-colors">Beranda</a>
-                        <a href="artikel.html" class="text-sky-600 font-black transition-colors border-b-2 border-sky-500">Artikel</a>
+                        <a href="artikel.html" class="text-sky-600 font-black border-b-2 border-sky-500">Artikel</a>
                         <a href="wahana.html" class="hover:text-sky-600 transition-colors">Wahana</a>
                         <a href="harga-tiket.html" class="hover:text-sky-600 transition-colors">Harga Tiket</a>
                         <a href="promo.html" class="hover:text-sky-600 transition-colors">Promo</a>
@@ -62,7 +55,7 @@
                         <a href="hubungi-kami.html" class="hover:text-sky-600 transition-colors">Hubungi Kami</a>
                     </div>
 
-                    <!-- Ikon Sosmed -->
+                    <!-- Ikon Sosmed (Mobile & Desktop) -->
                     <div class="flex items-center space-x-2.5 sm:space-x-4 md:border-l md:border-slate-200 md:pl-4 lg:pl-6">
                         <a href="https://www.instagram.com/labersa_riaufantasi/" target="_blank" class="text-pink-600 text-xl sm:text-2xl hover:scale-110 transition-transform"><i class="fab fa-instagram"></i></a>
                         <a href="https://www.facebook.com/riau.fantasi" target="_blank" class="text-blue-600 text-xl sm:text-2xl hover:scale-110 transition-transform"><i class="fab fa-facebook-f"></i></a>
@@ -92,230 +85,237 @@
         </div>
     </nav>
 
-    <!-- HEADER HALAMAN ARTIKEL -->
-    <header class="pt-32 pb-16 bg-gradient-to-b from-sky-100 to-sky-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <div class="inline-block bg-sky-200 text-sky-800 px-4 py-2 rounded-full font-black text-xs uppercase tracking-widest mb-4 shadow-sm">
-                <i class="far fa-newspaper"></i> Blog, Olahraga & Berita
+    <!-- Header Page -->
+    <header class="pt-28 md:pt-36 pb-12 bg-gradient-to-b from-sky-100/80 to-slate-50 border-b border-sky-100 text-center px-4">
+        <div class="max-w-4xl mx-auto">
+            <div class="inline-flex items-center gap-2 bg-sky-500/10 border border-sky-500/20 text-sky-700 px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest mb-4">
+                <i class="fas fa-newspaper"></i> Blog & Informasi Resmi
             </div>
-            <h1 class="text-4xl md:text-6xl font-black text-slate-900 mb-6 tracking-tight">Kumpulan <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-600 to-blue-600">Artikel & Info</span></h1>
-            <p class="text-lg text-slate-600 max-w-2xl mx-auto font-medium">Temukan penawaran terbaik, info tarif lapangan Futsal & Padel, informasi wahana, serta tips liburan seru di Riau Fantasi.</p>
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-black text-slate-900 mb-4 tracking-tight uppercase">
+                Artikel, Promo & <span class="text-sky-600">Berita Terbaru</span>
+            </h1>
+            <p class="text-slate-600 text-sm md:text-lg font-medium max-w-2xl mx-auto">
+                Dapatkan informasi promo spesial, panduan wahana, fasilitas olahraga, serta tips liburan seru bersama keluarga di Riau Fantasi.
+            </p>
         </div>
     </header>
 
-    <!-- MAIN CONTENT (GRID ARTIKEL) -->
-    <main>
+    <!-- Main Content -->
+    <main class="py-12 md:py-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            
             <div class="flex flex-col lg:flex-row gap-8 items-start">
                 
-                <!-- BAGIAN KIRI: DAFTAR ARTIKEL -->
+                <!-- KOLOM KIRI: DAFTAR SEMUA ARTIKEL -->
                 <div class="w-full lg:w-2/3">
-                    
                     <!-- Grid 2 Kolom untuk Artikel di Kiri -->
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
-                        <!-- 1. Promo KTP -->
-                        <a href="promo-ktp.html" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-slate-100 flex flex-col transform hover:-translate-y-2">
-                            <div class="relative h-44 overflow-hidden bg-purple-100">
-                                <img src="sep2.jpeg" alt="Promo KTP Riau" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 object-top">
-                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-full text-[10px] font-black text-purple-600 uppercase tracking-widest shadow-sm border border-white/50">Promo Identitas</div>
+                        <!-- 1. Promo HAPPY HOUR -->
+                        <a href="promo-happy-hour.html" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-slate-100 flex flex-col transform hover:-translate-y-2">
+                            <div class="relative h-44 overflow-hidden bg-red-100">
+                                <img src="happyhour1.jpeg" onerror="this.src='https://placehold.co/600x400/ef4444/ffffff?text=Promo+Happy+Hour'" alt="Promo HAPPY HOUR Riau Fantasi" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 object-top">
+                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-full text-[10px] font-black text-red-600 uppercase tracking-widest shadow-sm border border-white/50">Jam Spesial</div>
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <div class="flex items-center gap-3 text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-3 border-b border-slate-100 pb-3">
-                                    <span class="flex items-center gap-1.5"><i class="far fa-calendar-alt text-purple-400"></i> 01 Sep 2026</span>
+                                    <span class="flex items-center gap-1.5"><i class="far fa-calendar-alt text-red-500"></i> 01 Des 2026</span>
                                     <span class="w-1 h-1 rounded-full bg-slate-300"></span>
-                                    <span class="flex items-center gap-1.5"><i class="far fa-user-circle text-purple-400"></i> Mkt</span>
+                                    <span class="flex items-center gap-1.5"><i class="far fa-user-circle text-red-500"></i> Mkt</span>
                                 </div>
-                                <h3 class="text-lg font-black text-slate-800 mb-2 leading-tight group-hover:text-purple-600 transition-colors line-clamp-2">PROMO KTP: Warga Riau Liburan Cuma 25 Ribu!</h3>
-                                <p class="text-slate-500 text-xs leading-relaxed flex-grow line-clamp-3">Tunjukkan KTP kamu, 1 KTP bisa untuk 5 orang! Berlaku 1-20 September.</p>
+                                <h3 class="text-lg font-black text-slate-800 mb-2 leading-tight group-hover:text-red-600 transition-colors line-clamp-2">PROMO HAPPY HOUR: Spesial Desember Tiket Cuma 25 Ribu!</h3>
+                                <p class="text-slate-500 text-xs leading-relaxed flex-grow line-clamp-3">Berenang di jam pilihan lebih hemat! Berlaku 1-13 Des (12.00-15.00 WIB) & 14-23 Des (09.00-12.00 WIB).</p>
+                                <span class="text-red-600 font-bold text-xs mt-4 flex items-center gap-1.5 group-hover:gap-2 transition-all">Selengkapnya <i class="fas fa-arrow-right"></i></span>
+                            </div>
+                        </a>
+
+                        <!-- 2. Promo DESLIMA -->
+                        <a href="promo-deslima.html" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-slate-100 flex flex-col transform hover:-translate-y-2">
+                            <div class="relative h-44 overflow-hidden bg-purple-100">
+                                <img src="deslima.jpeg" onerror="this.src='https://placehold.co/600x400/9333ea/ffffff?text=Promo+Deslima'" alt="Promo DESLIMA Riau Fantasi" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 object-top">
+                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-full text-[10px] font-black text-purple-600 uppercase tracking-widest shadow-sm border border-white/50">Paket Rombongan</div>
+                            </div>
+                            <div class="p-6 flex flex-col flex-grow">
+                                <div class="flex items-center gap-3 text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-3 border-b border-slate-100 pb-3">
+                                    <span class="flex items-center gap-1.5"><i class="far fa-calendar-alt text-purple-500"></i> 01 Des 2026</span>
+                                    <span class="w-1 h-1 rounded-full bg-slate-300"></span>
+                                    <span class="flex items-center gap-1.5"><i class="far fa-user-circle text-purple-500"></i> Mkt</span>
+                                </div>
+                                <h3 class="text-lg font-black text-slate-800 mb-2 leading-tight group-hover:text-purple-600 transition-colors line-clamp-2">PROMO DESLIMA: Desember Berlima Cuma 300 Ribu!</h3>
+                                <p class="text-slate-500 text-xs leading-relaxed flex-grow line-clamp-3">Cuma 300 Ribu dapat 5 tiket masuk, gratis sewa gazebo 4 jam, dan 1 pelampung single.</p>
                                 <span class="text-purple-600 font-bold text-xs mt-4 flex items-center gap-1.5 group-hover:gap-2 transition-all">Selengkapnya <i class="fas fa-arrow-right"></i></span>
                             </div>
                         </a>
 
-                        <!-- 2. Promo BOSKUY -->
-                        <a href="promo-boskuy.html" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-slate-100 flex flex-col transform hover:-translate-y-2">
-                            <div class="relative h-44 overflow-hidden bg-blue-100">
-                                <img src="sep1.jpeg" alt="Promo BOSKUY" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 object-top">
-                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-full text-[10px] font-black text-blue-600 uppercase tracking-widest shadow-sm border border-white/50">Promo Online</div>
-                            </div>
-                            <div class="p-6 flex flex-col flex-grow">
-                                <div class="flex items-center gap-3 text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-3 border-b border-slate-100 pb-3">
-                                    <span class="flex items-center gap-1.5"><i class="far fa-calendar-alt text-blue-400"></i> 01 Sep 2026</span>
-                                    <span class="w-1 h-1 rounded-full bg-slate-300"></span>
-                                    <span class="flex items-center gap-1.5"><i class="far fa-user-circle text-blue-400"></i> Mkt</span>
-                                </div>
-                                <h3 class="text-lg font-black text-slate-800 mb-2 leading-tight group-hover:text-blue-600 transition-colors line-clamp-2">PROMO BOSKUY: Booking Online September Kuy!</h3>
-                                <p class="text-slate-500 text-xs leading-relaxed flex-grow line-clamp-3">Booking tiket online H-1, nikmati harga hemat mulai dari 30 Ribu. Bayar cash di loket.</p>
-                                <span class="text-blue-600 font-bold text-xs mt-4 flex items-center gap-1.5 group-hover:gap-2 transition-all">Selengkapnya <i class="fas fa-arrow-right"></i></span>
-                            </div>
-                        </a>
-
-                        <!-- 3. Promo SERLIMA -->
-                        <a href="promo-serlima.html" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-slate-100 flex flex-col transform hover:-translate-y-2">
-                            <div class="relative h-44 overflow-hidden bg-amber-100">
-                                <img src="sep3.jpeg" alt="Promo SERLIMA" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 object-top">
-                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-full text-[10px] font-black text-amber-600 uppercase tracking-widest shadow-sm border border-white/50">Rombongan</div>
-                            </div>
-                            <div class="p-6 flex flex-col flex-grow">
-                                <div class="flex items-center gap-3 text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-3 border-b border-slate-100 pb-3">
-                                    <span class="flex items-center gap-1.5"><i class="far fa-calendar-alt text-amber-500"></i> 01 Sep 2026</span>
-                                    <span class="w-1 h-1 rounded-full bg-slate-300"></span>
-                                    <span class="flex items-center gap-1.5"><i class="far fa-user-circle text-amber-500"></i> Mkt</span>
-                                </div>
-                                <h3 class="text-lg font-black text-slate-800 mb-2 leading-tight group-hover:text-amber-600 transition-colors line-clamp-2">PROMO SERLIMA: September Seru Berlima</h3>
-                                <p class="text-slate-500 text-xs leading-relaxed flex-grow line-clamp-3">Cuma 300 Ribu dapat 5 tiket, gratis sewa gazebo 4 jam, dan 1 pelampung single.</p>
-                                <span class="text-amber-600 font-bold text-xs mt-4 flex items-center gap-1.5 group-hover:gap-2 transition-all">Selengkapnya <i class="fas fa-arrow-right"></i></span>
-                            </div>
-                        </a>
-
-                        <!-- 4. Promo SERIA -->
-                        <a href="promo-seria.html" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-slate-100 flex flex-col transform hover:-translate-y-2">
+                        <!-- 3. Promo SPLASHCEMBER -->
+                        <a href="promo-splashcember.html" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-slate-100 flex flex-col transform hover:-translate-y-2">
                             <div class="relative h-44 overflow-hidden bg-sky-100">
-                                <img src="sep4.jpeg" alt="Promo SERIA" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 object-top">
-                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-full text-[10px] font-black text-sky-600 uppercase tracking-widest shadow-sm border border-white/50">Promo Reguler</div>
+                                <img src="splashcember.jpeg" onerror="this.src='https://placehold.co/600x400/0284c7/ffffff?text=Promo+Splashcember'" alt="Promo SPLASHCEMBER Riau Fantasi" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 object-top">
+                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-full text-[10px] font-black text-sky-600 uppercase tracking-widest shadow-sm border border-white/50">Promo Akhir Tahun</div>
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <div class="flex items-center gap-3 text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-3 border-b border-slate-100 pb-3">
-                                    <span class="flex items-center gap-1.5"><i class="far fa-calendar-alt text-sky-500"></i> 01 Sep 2026</span>
+                                    <span class="flex items-center gap-1.5"><i class="far fa-calendar-alt text-sky-500"></i> 01 Des 2026</span>
                                     <span class="w-1 h-1 rounded-full bg-slate-300"></span>
                                     <span class="flex items-center gap-1.5"><i class="far fa-user-circle text-sky-500"></i> Mkt</span>
                                 </div>
-                                <h3 class="text-lg font-black text-slate-800 mb-2 leading-tight group-hover:text-sky-600 transition-colors line-clamp-2">PROMO SERIA: September Seru di Riau Fantasi</h3>
-                                <p class="text-slate-500 text-xs leading-relaxed flex-grow line-clamp-3">Nikmati liburan hemat luar biasa bulan ini! Tiket Weekday 35K, Weekend 40K.</p>
+                                <h3 class="text-lg font-black text-slate-800 mb-2 leading-tight group-hover:text-sky-600 transition-colors line-clamp-2">PROMO SPLASHCEMBER: Desember Makin Seru, Saatnya Nyebur!</h3>
+                                <p class="text-slate-500 text-xs leading-relaxed flex-grow line-clamp-3">Tiket mulai Rp 35.000/orang (Weekday) & Rp 40.000/orang (Weekend). Berlaku 1-23 Desember 2026.</p>
                                 <span class="text-sky-600 font-bold text-xs mt-4 flex items-center gap-1.5 group-hover:gap-2 transition-all">Selengkapnya <i class="fas fa-arrow-right"></i></span>
                             </div>
                         </a>
 
-                        <!-- 5. KOLAM ARUS -->
+                        <!-- 4. Promo NOBAR -->
+                        <a href="promo-nobar.html" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-slate-100 flex flex-col transform hover:-translate-y-2">
+                            <div class="relative h-44 overflow-hidden bg-blue-100">
+                                <img src="nobar.jpeg" onerror="this.src='https://placehold.co/600x400/2563eb/ffffff?text=Promo+Nobar'" alt="Promo NOBAR Riau Fantasi" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 object-top">
+                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-full text-[10px] font-black text-blue-600 uppercase tracking-widest shadow-sm border border-white/50">Hot Promo</div>
+                            </div>
+                            <div class="p-6 flex flex-col flex-grow">
+                                <div class="flex items-center gap-3 text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-3 border-b border-slate-100 pb-3">
+                                    <span class="flex items-center gap-1.5"><i class="far fa-calendar-alt text-blue-500"></i> 05 Nov 2026</span>
+                                    <span class="w-1 h-1 rounded-full bg-slate-300"></span>
+                                    <span class="flex items-center gap-1.5"><i class="far fa-user-circle text-blue-500"></i> Mkt</span>
+                                </div>
+                                <h3 class="text-lg font-black text-slate-800 mb-2 leading-tight group-hover:text-blue-600 transition-colors line-clamp-2">PROMO NOBAR: November Berenang Cuma 20 Ribu!</h3>
+                                <p class="text-slate-500 text-xs leading-relaxed flex-grow line-clamp-3">Tiket waterpark cuma Rp 20.000/orang. Wajib daftar via WhatsApp tanggal 5-8 November 2026.</p>
+                                <span class="text-blue-600 font-bold text-xs mt-4 flex items-center gap-1.5 group-hover:gap-2 transition-all">Selengkapnya <i class="fas fa-arrow-right"></i></span>
+                            </div>
+                        </a>
+
+                        <!-- 5. Futsal & Padel Sport Centre -->
+                        <a href="artikel-futsal-padel.html" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-slate-100 flex flex-col transform hover:-translate-y-2">
+                            <div class="relative h-44 overflow-hidden bg-emerald-100">
+                                <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&q=80&w=600" alt="Labersa Sport Centre Futsal & Padel" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-full text-[10px] font-black text-emerald-600 uppercase tracking-widest shadow-sm border border-white/50">Sport Centre</div>
+                            </div>
+                            <div class="p-6 flex flex-col flex-grow">
+                                <div class="flex items-center gap-3 text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-3 border-b border-slate-100 pb-3">
+                                    <span class="flex items-center gap-1.5"><i class="far fa-calendar-alt text-emerald-500"></i> 15 Okt 2026</span>
+                                    <span class="w-1 h-1 rounded-full bg-slate-300"></span>
+                                    <span class="flex items-center gap-1.5"><i class="far fa-user-circle text-emerald-500"></i> Admin</span>
+                                </div>
+                                <h3 class="text-lg font-black text-slate-800 mb-2 leading-tight group-hover:text-emerald-600 transition-colors line-clamp-2">Daftar Harga Sewa Lapangan Futsal & Padel Labersa</h3>
+                                <p class="text-slate-500 text-xs leading-relaxed flex-grow line-clamp-3">Nikmati fasilitas 2 Lapangan Futsal standar dan 3 Lapangan Padel Full Indoor eksklusif dengan paket khusus pelajar.</p>
+                                <span class="text-emerald-600 font-bold text-xs mt-4 flex items-center gap-1.5 group-hover:gap-2 transition-all">Selengkapnya <i class="fas fa-arrow-right"></i></span>
+                            </div>
+                        </a>
+
+                        <!-- 6. KOLAM ARUS -->
                         <a href="artikel-kolam-arus.html" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-slate-100 flex flex-col transform hover:-translate-y-2">
-                            <div class="relative h-44 overflow-hidden bg-slate-200">
-                                <img src="https://labersa.github.io/arus.jpeg" alt="Kolam Arus Riau Fantasi Pekanbaru" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-full text-[10px] font-black text-cyan-600 uppercase tracking-widest shadow-sm border border-white/50">Info Wahana</div>
+                            <div class="relative h-44 overflow-hidden bg-cyan-100">
+                                <img src="https://labersa.github.io/arus.jpeg" onerror="this.src='https://placehold.co/600x400/06b6d4/ffffff?text=Lazy+River'" alt="Kolam Arus Riau Fantasi" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-full text-[10px] font-black text-cyan-600 uppercase tracking-widest shadow-sm border border-white/50">Wahana Favorit</div>
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <div class="flex items-center gap-3 text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-3 border-b border-slate-100 pb-3">
-                                    <span class="flex items-center gap-1.5"><i class="far fa-calendar-alt text-cyan-400"></i> 14 Apr 2026</span>
+                                    <span class="flex items-center gap-1.5"><i class="far fa-calendar-alt text-cyan-500"></i> 02 Okt 2026</span>
                                     <span class="w-1 h-1 rounded-full bg-slate-300"></span>
-                                    <span class="flex items-center gap-1.5"><i class="far fa-user-circle text-cyan-400"></i> Admin</span>
+                                    <span class="flex items-center gap-1.5"><i class="far fa-user-circle text-cyan-500"></i> Redaksi</span>
                                 </div>
-                                <h3 class="text-lg font-black text-slate-800 mb-2 leading-tight group-hover:text-cyan-600 transition-colors line-clamp-2">Bersantai di Kolam Arus (Lazy River) Terpanjang di Riau</h3>
-                                <p class="text-slate-500 text-xs leading-relaxed flex-grow line-clamp-3">Lelah memacu adrenalin? Saatnya bersantai mengapung di atas ban pelampung menyusuri Kolam Arus sepanjang ±950 meter...</p>
-                                <span class="text-cyan-500 font-bold text-xs mt-4 flex items-center gap-1.5 group-hover:gap-2 transition-all">Selengkapnya <i class="fas fa-arrow-right"></i></span>
+                                <h3 class="text-lg font-black text-slate-800 mb-2 leading-tight group-hover:text-cyan-600 transition-colors line-clamp-2">Menyusuri Kesegaran Lazy River Sepanjang 950 Meter</h3>
+                                <p class="text-slate-500 text-xs leading-relaxed flex-grow line-clamp-3">Bersantai di atas ban pelampung mengikuti arus air yang menyegarkan mengelilingi area taman rekreasi Riau Fantasi.</p>
+                                <span class="text-cyan-600 font-bold text-xs mt-4 flex items-center gap-1.5 group-hover:gap-2 transition-all">Selengkapnya <i class="fas fa-arrow-right"></i></span>
                             </div>
                         </a>
 
-                        <!-- 6. Tips Liburan -->
+                        <!-- 7. Promo AGUS5 -->
+                        <a href="promo-agus5.html" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-slate-100 flex flex-col transform hover:-translate-y-2">
+                            <div class="relative h-44 overflow-hidden bg-teal-100">
+                                <img src="https://labersa.github.io/adventure.png" onerror="this.src='https://placehold.co/600x400/0d9488/ffffff?text=Paket+AGUS5'" alt="Promo AGUS5 Riau Fantasi" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-full text-[10px] font-black text-teal-600 uppercase tracking-widest shadow-sm border border-white/50">Arsip Promo</div>
+                            </div>
+                            <div class="p-6 flex flex-col flex-grow">
+                                <div class="flex items-center gap-3 text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-3 border-b border-slate-100 pb-3">
+                                    <span class="flex items-center gap-1.5"><i class="far fa-calendar-alt text-teal-500"></i> 01 Agu 2026</span>
+                                    <span class="w-1 h-1 rounded-full bg-slate-300"></span>
+                                    <span class="flex items-center gap-1.5"><i class="far fa-user-circle text-teal-500"></i> Mkt</span>
+                                </div>
+                                <h3 class="text-lg font-black text-slate-800 mb-2 leading-tight group-hover:text-teal-600 transition-colors line-clamp-2">PAKET AGUS5: Agustus Berlima Makin Meriah!</h3>
+                                <p class="text-slate-500 text-xs leading-relaxed flex-grow line-clamp-3">Paket spesial kemerdekaan untuk 5 orang sudah termasuk fasilitas gazebo dan pelampung gratis.</p>
+                                <span class="text-teal-600 font-bold text-xs mt-4 flex items-center gap-1.5 group-hover:gap-2 transition-all">Selengkapnya <i class="fas fa-arrow-right"></i></span>
+                            </div>
+                        </a>
+
+                        <!-- 8. Tips Liburan -->
                         <a href="tips-liburan-anak.html" class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group border border-slate-100 flex flex-col transform hover:-translate-y-2">
-                            <div class="relative h-44 overflow-hidden bg-slate-200">
-                                <img src="https://labersa.github.io/baby.jpeg" alt="Tips Liburan Keluarga" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" style="object-position: center 20%;">
-                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-full text-[10px] font-black text-blue-600 uppercase tracking-widest shadow-sm border border-white/50">Tips Liburan</div>
+                            <div class="relative h-44 overflow-hidden bg-amber-100">
+                                <img src="https://labersa.github.io/baby.jpeg" onerror="this.src='https://placehold.co/600x400/f59e0b/ffffff?text=Tips+Liburan'" alt="Tips Liburan Anak di Waterpark" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                                <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3 py-1.5 rounded-full text-[10px] font-black text-amber-600 uppercase tracking-widest shadow-sm border border-white/50">Tips Keluarga</div>
                             </div>
                             <div class="p-6 flex flex-col flex-grow">
                                 <div class="flex items-center gap-3 text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-3 border-b border-slate-100 pb-3">
-                                    <span class="flex items-center gap-1.5"><i class="far fa-calendar-alt text-blue-400"></i> 12 Apr 2026</span>
+                                    <span class="flex items-center gap-1.5"><i class="far fa-calendar-alt text-amber-500"></i> 18 Jul 2026</span>
                                     <span class="w-1 h-1 rounded-full bg-slate-300"></span>
-                                    <span class="flex items-center gap-1.5"><i class="far fa-user-circle text-blue-400"></i> Admin</span>
+                                    <span class="flex items-center gap-1.5"><i class="far fa-user-circle text-amber-500"></i> Redaksi</span>
                                 </div>
-                                <h3 class="text-lg font-black text-slate-800 mb-2 leading-tight group-hover:text-blue-600 transition-colors line-clamp-2">5 Tips Liburan Seru dan Aman Bersama Anak di Waterpark</h3>
-                                <p class="text-slate-500 text-xs leading-relaxed flex-grow line-clamp-3">Pastikan keluarga tetap aman, nyaman, dan sehat selama bermain air. Mulai dari persiapan tabir surya hingga memilih wahana...</p>
-                                <span class="text-blue-500 font-bold text-xs mt-4 flex items-center gap-1.5 group-hover:gap-2 transition-all">Selengkapnya <i class="fas fa-arrow-right"></i></span>
+                                <h3 class="text-lg font-black text-slate-800 mb-2 leading-tight group-hover:text-amber-600 transition-colors line-clamp-2">7 Tips Aman & Nyaman Mengajak Si Kecil Bermain di Waterpark</h3>
+                                <p class="text-slate-500 text-xs leading-relaxed flex-grow line-clamp-3">Simak perlengkapan wajib yang perlu dibawa serta panduan keamanan saat menemani anak bermain di kolam renang.</p>
+                                <span class="text-amber-600 font-bold text-xs mt-4 flex items-center gap-1.5 group-hover:gap-2 transition-all">Selengkapnya <i class="fas fa-arrow-right"></i></span>
                             </div>
                         </a>
 
                     </div>
-
-                    <!-- Pagination -->
-                    <div class="mt-16 flex justify-center items-center gap-2">
-                        <button class="w-10 h-10 rounded-full bg-white border border-slate-200 text-slate-400 flex items-center justify-center cursor-not-allowed shadow-sm">
-                            <i class="fas fa-chevron-left"></i>
-                        </button>
-                        <button class="w-10 h-10 rounded-full bg-sky-500 text-white font-bold flex items-center justify-center shadow-md">
-                            1
-                        </button>
-                        <button class="w-10 h-10 rounded-full bg-white border border-slate-200 text-slate-600 font-bold hover:bg-sky-50 hover:text-sky-600 transition-colors shadow-sm flex items-center justify-center">
-                            2
-                        </button>
-                        <button class="w-10 h-10 rounded-full bg-white border border-slate-200 text-slate-600 hover:bg-sky-50 hover:text-sky-600 transition-colors flex items-center justify-center shadow-sm">
-                            <i class="fas fa-chevron-right"></i>
-                        </button>
-                    </div>
-
                 </div>
 
-                <!-- BAGIAN KANAN: SIDEBAR (Artikel Populer) -->
+                <!-- KOLOM KANAN: SIDEBAR ARTIKEL POPULER & MENU CEPAT -->
                 <aside class="w-full lg:w-1/3 mt-8 lg:mt-0">
                     <div class="bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-200/60 sticky top-24">
-                        
                         <h3 class="text-xl font-black text-slate-800 mb-6 border-b-2 border-emerald-500 pb-3 flex items-center gap-2">
                             <span class="w-2 h-6 bg-emerald-500 rounded-full inline-block"></span> Artikel Populer
                         </h3>
-                        <div class="space-y-6">
-                            <!-- 1. Futsal Padel -->
+                        <div class="space-y-6 mb-10">
+                            <!-- 1. Promo Happy Hour -->
+                            <a href="promo-happy-hour.html" class="flex gap-4 cursor-pointer group">
+                                <span class="text-4xl font-black text-red-500 leading-none">#1</span>
+                                <div>
+                                    <h4 class="font-bold text-slate-700 text-sm leading-snug group-hover:text-red-600 transition-colors">PROMO HAPPY HOUR: Spesial Desember Tiket Cuma 25 Ribu!</h4>
+                                    <span class="text-[10px] text-red-600 font-bold mt-1 inline-block uppercase">Jam Spesial</span>
+                                </div>
+                            </a>
+                            <!-- 2. Promo Deslima -->
+                            <a href="promo-deslima.html" class="flex gap-4 cursor-pointer group">
+                                <span class="text-4xl font-black text-slate-200 group-hover:text-purple-500 transition-colors leading-none">#2</span>
+                                <div>
+                                    <h4 class="font-bold text-slate-700 text-sm leading-snug group-hover:text-purple-600 transition-colors">PROMO DESLIMA: Desember Berlima Cuma 300 Ribu!</h4>
+                                    <span class="text-[10px] text-slate-400 font-bold mt-1 inline-block uppercase">Paket Rombongan</span>
+                                </div>
+                            </a>
+                            <!-- 3. Promo Splashcember -->
+                            <a href="promo-splashcember.html" class="flex gap-4 cursor-pointer group">
+                                <span class="text-4xl font-black text-slate-200 group-hover:text-sky-500 transition-colors leading-none">#3</span>
+                                <div>
+                                    <h4 class="font-bold text-slate-700 text-sm leading-snug group-hover:text-sky-600 transition-colors">PROMO SPLASHCEMBER: Desember Makin Seru!</h4>
+                                    <span class="text-[10px] text-slate-400 font-bold mt-1 inline-block uppercase">Promo Akhir Tahun</span>
+                                </div>
+                            </a>
+                            <!-- 4. Promo Nobar -->
+                            <a href="promo-nobar.html" class="flex gap-4 cursor-pointer group">
+                                <span class="text-4xl font-black text-slate-200 group-hover:text-blue-500 transition-colors leading-none">#4</span>
+                                <div>
+                                    <h4 class="font-bold text-slate-700 text-sm leading-snug group-hover:text-blue-600 transition-colors">PROMO NOBAR: November Berenang Cuma 20 Ribu!</h4>
+                                    <span class="text-[10px] text-slate-400 font-bold mt-1 inline-block uppercase">Hot Promo</span>
+                                </div>
+                            </a>
+                            <!-- 5. Futsal Padel -->
                             <a href="artikel-futsal-padel.html" class="flex gap-4 cursor-pointer group">
-                                <span class="text-4xl font-black text-emerald-500 leading-none">#1</span>
+                                <span class="text-4xl font-black text-slate-200 group-hover:text-emerald-500 transition-colors leading-none">#5</span>
                                 <div>
                                     <h4 class="font-bold text-slate-700 text-sm leading-snug group-hover:text-emerald-600 transition-colors">Daftar Harga Sewa Lapangan Futsal & Padel Labersa</h4>
                                     <span class="text-[10px] text-emerald-600 font-bold mt-1 inline-block uppercase">Riau Sport Centre</span>
                                 </div>
                             </a>
-                            <!-- 2. Promo KTP -->
-                            <a href="promo-ktp.html" class="flex gap-4 cursor-pointer group">
-                                <span class="text-4xl font-black text-slate-200 group-hover:text-emerald-500 transition-colors leading-none">#2</span>
-                                <div>
-                                    <h4 class="font-bold text-slate-700 text-sm leading-snug group-hover:text-emerald-600 transition-colors">PROMO KTP: Warga Riau Liburan Cuma 25 Ribu!</h4>
-                                    <span class="text-[10px] text-slate-400 font-bold mt-1 inline-block uppercase">Promo Identitas</span>
-                                </div>
-                            </a>
-                            <!-- 3. Promo BOSKUY -->
-                            <a href="promo-boskuy.html" class="flex gap-4 cursor-pointer group">
-                                <span class="text-4xl font-black text-slate-200 group-hover:text-emerald-500 transition-colors leading-none">#3</span>
-                                <div>
-                                    <h4 class="font-bold text-slate-700 text-sm leading-snug group-hover:text-emerald-600 transition-colors">PROMO BOSKUY: Booking Online September Kuy!</h4>
-                                    <span class="text-[10px] text-slate-400 font-bold mt-1 inline-block uppercase">Promo Online</span>
-                                </div>
-                            </a>
-                            <!-- 4. Promo SERLIMA -->
-                            <a href="promo-serlima.html" class="flex gap-4 cursor-pointer group">
-                                <span class="text-4xl font-black text-slate-200 group-hover:text-emerald-500 transition-colors leading-none">#4</span>
-                                <div>
-                                    <h4 class="font-bold text-slate-700 text-sm leading-snug group-hover:text-emerald-600 transition-colors">PROMO SERLIMA: September Seru Berlima Cuma 300K</h4>
-                                    <span class="text-[10px] text-slate-400 font-bold mt-1 inline-block uppercase">Rombongan</span>
-                                </div>
-                            </a>
-                            <!-- 5. Promo SERIA -->
-                            <a href="promo-seria.html" class="flex gap-4 cursor-pointer group">
-                                <span class="text-4xl font-black text-slate-200 group-hover:text-emerald-500 transition-colors leading-none">#5</span>
-                                <div>
-                                    <h4 class="font-bold text-slate-700 text-sm leading-snug group-hover:text-emerald-600 transition-colors">PROMO SERIA: September Seru di Riau Fantasi</h4>
-                                    <span class="text-[10px] text-slate-400 font-bold mt-1 inline-block uppercase">Promo Reguler</span>
-                                </div>
-                            </a>
                         </div>
 
                         <!-- Menu Cepat Sidebar -->
-                        <h3 class="text-xl font-black text-slate-800 mb-6 border-b-2 border-sky-100 pb-3 mt-10 flex items-center gap-2">
-                            <span class="w-2 h-6 bg-sky-500 rounded-full inline-block"></span> Menu Cepat
+                        <h3 class="text-lg font-black text-slate-800 mb-4 border-b-2 border-sky-200 pb-2 flex items-center gap-2">
+                            <span class="w-2 h-5 bg-sky-500 rounded-full inline-block"></span> Menu Cepat
                         </h3>
-                        <ul class="space-y-3">
-                            <li><a href="index.html" class="flex items-center justify-between text-sm font-bold text-slate-600 hover:text-sky-600 bg-slate-50 hover:bg-sky-50 border border-slate-100 hover:border-sky-100 px-5 py-3 rounded-xl transition-all hover:scale-[1.02]">Beranda <i class="fas fa-chevron-right text-[10px]"></i></a></li>
-                            <li><a href="artikel.html" class="flex items-center justify-between text-sm font-bold text-slate-600 hover:text-sky-600 bg-slate-50 hover:bg-sky-50 border border-slate-100 hover:border-sky-100 px-5 py-3 rounded-xl transition-all hover:scale-[1.02]">Artikel & Blog <i class="fas fa-chevron-right text-[10px]"></i></a></li>
-                            <li><a href="booking-olahraga.html" class="flex items-center justify-between text-sm font-bold text-slate-600 hover:text-emerald-600 bg-emerald-50/50 hover:bg-emerald-50 border border-emerald-100 px-5 py-3 rounded-xl transition-all hover:scale-[1.02]">Booking Futsal & Padel <i class="fas fa-running text-[10px] text-emerald-600"></i></a></li>
-                            <li><a href="wahana.html" class="flex items-center justify-between text-sm font-bold text-slate-600 hover:text-sky-600 bg-slate-50 hover:bg-sky-50 border border-slate-100 hover:border-sky-100 px-5 py-3 rounded-xl transition-all hover:scale-[1.02]">Daftar Wahana <i class="fas fa-chevron-right text-[10px]"></i></a></li>
-                            <li><a href="harga-tiket.html" class="flex items-center justify-between text-sm font-bold text-slate-600 hover:text-sky-600 bg-slate-50 hover:bg-sky-50 border border-slate-100 hover:border-sky-100 px-5 py-3 rounded-xl transition-all hover:scale-[1.02]">Harga Tiket & Sewa <i class="fas fa-chevron-right text-[10px]"></i></a></li>
-                            <li><a href="promo.html" class="flex items-center justify-between text-sm font-bold text-slate-600 hover:text-sky-600 bg-slate-50 hover:bg-sky-50 border border-slate-100 hover:border-sky-100 px-5 py-3 rounded-xl transition-all hover:scale-[1.02]">Promo Spesial <i class="fas fa-chevron-right text-[10px]"></i></a></li>
-                            <li><a href="fasilitas.html" class="flex items-center justify-between text-sm font-bold text-slate-600 hover:text-sky-600 bg-slate-50 hover:bg-sky-50 border border-slate-100 hover:border-sky-100 px-5 py-3 rounded-xl transition-all hover:scale-[1.02]">Fasilitas <i class="fas fa-chevron-right text-[10px]"></i></a></li>
+                        <ul class="space-y-2.5">
+                            <li><a href="index.html" class="flex items-center justify-between text-xs font-bold text-slate-600 hover:text-sky-600 bg-slate-50 hover:bg-sky-50 border border-slate-100 px-4 py-3 rounded-xl transition-all">Beranda <i class="fas fa-chevron-right text-[10px]"></i></a></li>
+                            <li><a href="harga-tiket.html" class="flex items-center justify-between text-xs font-bold text-slate-600 hover:text-sky-600 bg-slate-50 hover:bg-sky-50 border border-slate-100 px-4 py-3 rounded-xl transition-all">Harga Tiket & Sewa <i class="fas fa-chevron-right text-[10px]"></i></a></li>
+                            <li><a href="wahana.html" class="flex items-center justify-between text-xs font-bold text-slate-600 hover:text-sky-600 bg-slate-50 hover:bg-sky-50 border border-slate-100 px-4 py-3 rounded-xl transition-all">Daftar Wahana <i class="fas fa-chevron-right text-[10px]"></i></a></li>
+                            <li><a href="booking.html" class="flex items-center justify-between text-xs font-bold text-white bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-600 hover:to-blue-700 px-4 py-3 rounded-xl shadow-md transition-all">Booking Online <i class="fas fa-ticket-alt text-xs"></i></a></li>
                         </ul>
-
-                        <!-- Tombol Cepat Booking -->
-                        <div class="mt-10 space-y-3 text-center">
-                            <a href="booking-olahraga.html" class="block w-full bg-gradient-to-r from-emerald-500 to-green-600 hover:from-emerald-600 hover:to-green-700 text-white font-black py-4 rounded-xl shadow-lg transition-transform hover:-translate-y-1 uppercase tracking-widest text-xs">
-                                <i class="fas fa-futbol mr-2"></i> Booking Futsal & Padel
-                            </a>
-                            <a href="booking.html" class="block w-full bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-600 hover:to-blue-700 text-white font-black py-4 rounded-xl shadow-lg transition-transform hover:-translate-y-1 uppercase tracking-widest text-xs">
-                                <i class="fas fa-ticket-alt mr-2"></i> Pesan Tiket Waterpark
-                            </a>
-                        </div>
                     </div>
                 </aside>
 
@@ -323,14 +323,9 @@
         </div>
     </main>
 
-    <!-- OMBAK PEMBATAS FOOTER -->
-    <div class="relative leading-none pointer-events-none -mt-4 z-10 w-full">
-        <svg class="relative block w-full h-16 md:h-32" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320" preserveAspectRatio="none">
-            <path fill="#172554" d="M0,160L80,170.7C160,181,320,203,480,186.7C640,171,800,117,960,112C1120,107,1280,149,1360,170.7L1440,192L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z"></path>
-        </svg>
-    </div>
-
-    <!-- FOOTER MASTER LENGKAP -->
+    <!-- ========================================== -->
+    <!-- FOOTER MASTER                              -->
+    <!-- ========================================== -->
     <footer id="kontak-footer" class="bg-blue-950 text-slate-300 pt-12 pb-8 text-shadow-none relative z-40">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-left text-shadow-none">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 mb-10 text-shadow-none">
@@ -338,7 +333,7 @@
                 <!-- Kolom 1: Info & Sosmed -->
                 <div class="space-y-5 text-shadow-none">
                     <img src="https://labersa.github.io/rifan.png" alt="Logo Footer Riau Fantasi" class="h-16 w-auto rounded-2xl shadow-lg">
-                    <p class="text-xs leading-relaxed text-blue-200 font-medium pr-4">Destinasi wisata air dan fasilitas olahraga Futsal & Padel terbaik di Pekanbaru, Riau. Ciptakan momen seru bersama keluarga tercinta di Riau Fantasi.</p>
+                    <p class="text-xs leading-relaxed text-blue-200 font-medium pr-4">Destinasi wisata air terbaik di Pekanbaru, Riau. Ciptakan momen seru bersama keluarga tercinta di Riau Fantasi.</p>
                     <div class="flex space-x-4">
                         <a href="https://www.instagram.com/labersa_riaufantasi/" target="_blank" class="w-8 h-8 rounded-full bg-white text-pink-600 flex items-center justify-center hover:scale-110 transition-transform shadow-lg text-shadow-none"><i class="fab fa-instagram text-base"></i></a>
                         <a href="https://www.facebook.com/riau.fantasi" target="_blank" class="w-8 h-8 rounded-full bg-white text-blue-600 flex items-center justify-center hover:scale-110 transition-transform shadow-lg text-shadow-none"><i class="fab fa-facebook-f text-base"></i></a>
@@ -353,7 +348,6 @@
                     <ul class="space-y-3 text-[11px] font-bold uppercase tracking-widest text-blue-200">
                         <li><a href="index.html" class="hover:text-white transition-colors flex items-center gap-2"><i class="fas fa-chevron-right text-[8px] text-sky-500"></i> Beranda</a></li>
                         <li><a href="artikel.html" class="hover:text-white transition-colors flex items-center gap-2"><i class="fas fa-chevron-right text-[8px] text-sky-500"></i> Artikel & Blog</a></li>
-                        <li><a href="booking-olahraga.html" class="hover:text-white transition-colors flex items-center gap-2"><i class="fas fa-chevron-right text-[8px] text-emerald-400"></i> Booking Futsal & Padel</a></li>
                         <li><a href="wahana.html" class="hover:text-white transition-colors flex items-center gap-2"><i class="fas fa-chevron-right text-[8px] text-sky-500"></i> Daftar Wahana</a></li>
                         <li><a href="harga-tiket.html" class="hover:text-white transition-colors flex items-center gap-2"><i class="fas fa-chevron-right text-[8px] text-sky-500"></i> Harga Tiket & Sewa</a></li>
                         <li><a href="promo.html" class="hover:text-white transition-colors flex items-center gap-2"><i class="fas fa-chevron-right text-[8px] text-sky-500"></i> Promo Spesial</a></li>
@@ -368,16 +362,16 @@
                         <li class="flex items-start"><i class="fas fa-map-marker-alt mt-1 mr-2 text-sky-400"></i> Jl. Labersa, Tanah Merah, Siak Hulu, Kab. Kampar, Riau 28284</li>
                         <li><a href="https://wa.me/628117696599" target="_blank" class="flex items-center hover:text-green-400 transition-colors"><i class="fab fa-whatsapp mr-2 text-green-400 text-base"></i> 0811-7696-599 (Hendra)</a></li>
                         <li><a href="https://wa.me/628117673499" target="_blank" class="flex items-center hover:text-green-400 transition-colors"><i class="fab fa-whatsapp mr-2 text-green-400 text-base"></i> 0811-7673-499 (Dedi)</a></li>
-                        <li><a href="https://wa.me/6282389315035" target="_blank" class="flex items-center hover:text-green-400 transition-colors"><i class="fab fa-whatsapp mr-2 text-green-400 text-base"></i> 0823-8931-5035 (Catur)</a></li>
+                        <li><a href="mailto:riaufantasi@gmail.com" class="flex items-center hover:text-sky-400 transition-colors"><i class="fas fa-envelope mr-2 text-sky-400 text-base"></i> riaufantasi@gmail.com</a></li>
                     </ul>
                     
                     <!-- Peta Miniature -->
                     <div class="group relative mt-3 rounded-2xl overflow-hidden shadow-inner border-2 border-sky-900 h-24 bg-slate-800 transition-all hover:border-sky-500">
                         <a href="https://maps.app.goo.gl/qCHAubETn7165Uuy8" target="_blank" class="block w-full h-full relative text-shadow-none">
-                            <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80&w=400&h=200" class="w-full h-full object-cover opacity-60 group-hover:scale-110 transition-transform duration-500" alt="Map Labersa Sport Centre">
+                            <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80&w=400&h=200" class="w-full h-full object-cover opacity-60 group-hover:scale-110 transition-transform duration-500" alt="Map Riau Fantasi">
                             <div class="absolute inset-0 flex flex-col items-center justify-center bg-blue-900/40 group-hover:bg-blue-900/20 transition-colors text-shadow-none">
                                 <i class="fas fa-map-marked-alt text-xl text-white mb-1 shadow-md"></i>
-                                <span class="text-[8px] font-black text-white uppercase tracking-widest bg-sky-600/80 px-2 py-0.5 rounded shadow-lg text-shadow-none">Buka Google Maps</span>
+                                <span class="text-[8px] font-black text-white uppercase tracking-widest bg-blue-600/80 px-2 py-0.5 rounded shadow-lg text-shadow-none">Buka Google Maps</span>
                             </div>
                         </a>
                     </div>
@@ -397,18 +391,16 @@
         </div>
     </footer>
 
-    <!-- Notifikasi Toast -->
-    <div id="toast" class="fixed bottom-5 right-5 bg-slate-800 text-white px-5 py-3 rounded-xl shadow-2xl transform translate-y-20 opacity-0 transition-all duration-300 z-50 flex items-center gap-3 font-medium text-sm pointer-events-none">
-        <i class="fas fa-check-circle text-green-400"></i> <span id="toast-message">Berhasil!</span>
-    </div>
-
     <!-- Floating WhatsApp Button -->
     <a href="https://wa.me/628117696599" target="_blank" class="fixed bottom-8 right-8 z-[90] group flex items-center justify-center">
+        <!-- Tooltip Text -->
         <span class="absolute right-20 bg-white text-slate-700 text-sm font-black px-4 py-2.5 rounded-2xl shadow-xl border border-slate-100 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-x-4 group-hover:translate-x-0 whitespace-nowrap pointer-events-none flex items-center gap-2">
             <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span> Chat Kami
         </span>
+        <!-- Button Pulse Effect -->
         <div class="absolute inset-0 bg-green-400 rounded-full animate-ping opacity-75"></div>
-        <div class="relative bg-gradient-to-tr from-green-500 to-emerald-400 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-[0_10px_20px_-5px_rgba(16,185,129,0.5)] group-hover:scale-110 transition-transform duration-300 border-2 border-white">
+        <!-- Main Button -->
+        <div class="relative bg-gradient-to-tr from-green-500 to-emerald-400 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-[0_10px_20px_-5px_rgba(34,197,94,0.5)] group-hover:scale-110 transition-transform duration-300 border-2 border-white">
             <i class="fab fa-whatsapp"></i>
         </div>
     </a>
